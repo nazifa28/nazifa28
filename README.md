@@ -4,7 +4,7 @@
 <a href="mailto:thazifa28@gmail.com"><img src="assets/email.svg" alt="Email me" width="180"></a>
 <a href="https://bakesmart-eosin.vercel.app/"><img src="assets/demo.svg" alt="BakeSmart live demo" width="180"></a>
 
-<img src="assets/hero.svg" alt="Nazifa Tahsin, software, web, AI and data, computer science at BRAC University" width="100%">
+<img src="assets/hero.svg" alt="Nazifa Tahsin, looking for software and AI internships, computer science at BRAC University" width="100%">
 
 <img src="assets/thesis.svg" alt="Thesis, grade A: walking guidance for blind pedestrians using computer vision and a vision-language model" width="100%">
 
