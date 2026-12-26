@@ -1,17 +1,15 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Nazifa Tahsin, computer science at BRAC University. Web apps and computer vision." width="100%"></picture>
+<a href="https://www.linkedin.com/in/nazifa-tahsin-226512307"><img src="assets/linkedin.svg" alt="LinkedIn" width="180"></a>
+<a href="mailto:thazifa28@gmail.com"><img src="assets/email.svg" alt="Email me" width="180"></a>
+<a href="https://bakesmart-eosin.vercel.app/"><img src="assets/demo.svg" alt="BakeSmart live demo" width="180"></a>
 
-<br><br>
+<img src="assets/hero.svg" alt="Nazifa Tahsin, looking for AI and ML internships, CSE graduate of BRAC University" width="100%">
 
-<a href="https://www.linkedin.com/in/nazifa-tahsin-226512307"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="180"></picture></a>
-<a href="mailto:tnazifa28@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email me" width="180"></picture></a>
+<img src="assets/thesis.svg" alt="Thesis, grade A: walking guidance for blind pedestrians using computer vision and a vision-language model" width="100%">
 
-<br><br>
+<p><img src="assets/burnout.svg" alt="Burnout prediction: 11 classifiers on 150,000 student records" width="32%"> <a href="https://bakesmart-eosin.vercel.app/"><img src="assets/bakesmart.svg" alt="BakeSmart: bakery e-commerce in React and Node" width="32%"></a> <img src="assets/findit.svg" alt="FindIt: lost and found for BRAC University in Django" width="32%"></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/thesis-dark.svg"><img src="assets/thesis-light.svg" alt="Thesis: vision-language models for low-vision navigation" width="420"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/bakesmart-dark.svg"><img src="assets/bakesmart-light.svg" alt="BakeSmart: MERN bakery shop" width="420"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/findit-dark.svg"><img src="assets/findit-light.svg" alt="FindIt: lost and found for BRAC University, built with Django" width="420"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/burnout-dark.svg"><img src="assets/burnout-light.svg" alt="Student burnout prediction with scikit-learn and XGBoost" width="420"></picture>
+<img src="assets/skills.svg" alt="Skills: Python, PyTorch, scikit-learn, computer vision, SQL, MongoDB, Git" width="100%">
 
 </div>
